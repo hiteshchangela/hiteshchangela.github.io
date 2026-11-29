@@ -1,2 +1,2 @@
-# Publishing
-Review image permissions and credits before public upload. Confirm publication details and profile links. Videos and downloadable CV are intentionally omitted pending review. Create a public repository named YOURUSERNAME.github.io on GitHub, upload index.html and the assets folder at its root, then Settings > Pages > Deploy from a branch > main / (root). Open the URL GitHub provides. For local preview unzip and open index.html.
+# Version 5 draft
+Open index.html locally. Copy index.html, assets/ and .nojekyll into GitHub repository root after review. Outstanding: spacecraft and Diamond photos, permissions, priority claims, external links and browser testing.
