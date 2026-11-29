@@ -1,2 +1,3 @@
-# Version 5 draft
-Open index.html locally. Copy index.html, assets/ and .nojekyll into GitHub repository root after review. Outstanding: spacecraft and Diamond photos, permissions, priority claims, external links and browser testing.
+# Website version 5.1
+Open index.html locally. Upload index.html and the contents of assets/ to the corresponding GitHub locations.
+Outstanding: official spacecraft images and Diamond aerial photo (network retrieval unavailable); image reuse permissions and external links not independently verified.
